@@ -1,23 +1,23 @@
-[[Is it secure?]]
+### [[Is it secure?]]
 
-[[How to get it?]]
+### [[How to get it?]]
 
-[[How to build it?]]
+### [[How to build it?]]
 
-[[Where is config file?]]
+### [[Where is config file?]]
 
-[[What is token secret and where to get it?]]
+### [[What is token secret and where to get it?]]
 
-[[Is there a CLI?]]
+### [[Is there a CLI?]]
 
-[[Manually typing codes is boring, is there a Bad USB mode?]]
+### [[Manually typing codes is boring, is there a Bad USB mode?]]
 
-[[How to add new token?]]
+### [[How to add new token?]]
 
-[[How to change\recover PIN?]]
+### [[How to change\recover PIN?]]
 
-[[How to backup?]]
+### [[How to backup?]]
 
-[[How to reset application?]]
+### [[How to reset application?]]
 
-[[Flipper Authenticator generates invalid codes, why so?]]
+### [[Flipper Authenticator generates invalid codes, why so?]]
