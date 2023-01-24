@@ -1,1 +1,30 @@
+## Using CLI
+
+This option is the most user-friendly and convenient way to add new token.
+1. Launch Flipper Authenticator application
+2. Provide PIN if you setup it
+3. Connect to your Flipper using some telnet agent or just use [web-based](https://lab.flipper.net/cli) agent.
+4. Run `totp add <token_name>` command, where `<token_name>` is some user-friendly name of the token which will allow you to identify it
+5. Enter [[token secret|What is token secret and where to get it?]] and confirm it with <ENTER> key
+
+Optionally `totp add` command may accept following options
+
+* `-a <algo>`, where `<algo>` is token hashing algorithm (could be `sha1`, `sha256` or `sha512`)
+* `-d <digits>`, where `<digits>` is number of digits to generate (could be `6` or `8`)
+* `-l <duration>`, where `<duration>` is token lifetime duration in seconds (must be between `15` and `255`)
+
+These options are optional and need to be passed only in case if you are strongly sure that default values are not acceptable for your case.
+
+## Manually updating config file
+
 TBD
+
+## Using built-in GUI
+
+This option is not that convenient, but still could be used.
+1. Launch Flipper Authenticator application
+2. Provide PIN if you setup it
+3. Click central button to open menu
+4. Using navigation keys select option "Add new token"
+5. On the new screen use navigation keys to provide all the required information
+6. Once all the information provided - select "Confirm" button and confirm adding new token by pressing central button
