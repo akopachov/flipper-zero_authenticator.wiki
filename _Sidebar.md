@@ -1,3 +1,3 @@
-* [[Home|Home]]
-* [[FAQ|FAQ]]
-  * [[Is it secure?|Is it secure?]]
+* ## [[Home|Home]]
+* ## [[FAQ|FAQ]]
+  * ### [[Is it secure?|Is it secure?]]
