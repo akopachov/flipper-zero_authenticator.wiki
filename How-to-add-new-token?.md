@@ -24,7 +24,7 @@ TBD
 This option is not that convenient, but still could be used.
 1. Launch Flipper Authenticator application
 2. Provide PIN if you setup it
-3. Click central button to open menu
+3. Press "OK" button to open application menu
 4. Using navigation keys select option "Add new token"
 5. On the new screen use navigation keys to provide all the required information
-6. Once all the information provided - select "Confirm" button and confirm adding new token by pressing central button
+6. Once all the information provided - focus "Confirm" button on the screen and confirm adding new token by pressing "OK" button on Flipper Zero device
