@@ -17,7 +17,7 @@ These options are optional and need to be passed only in case if you are strongl
 
 ## Manually updating config file
 
-TBD
+It is possible to copy&paste plain token secret straight into config file. To do that, take a look at [config file format description](https://github.com/akopachov/flipper-zero_authenticator/blob/master/docs/conf-file_description.md) and use it as a reference to add new token straight in config file. Then use plain token secret for `TokenSecret` section. Finally, run Flipper Authenticator app to make sure your newly added token is added and to let application encrypt it.
 
 ## Using built-in GUI
 
