@@ -6,4 +6,6 @@ So in theory to get plain token secret it is necessary to have original Flipper 
 
 If user provides plain token secret manually straight to a config file, once app will be launched it will detect plain token, will encrypt it and will replace plain token secret with encrypted copy.
 
-Let me know if you have an ideas of how we can make Flipper Authenticator even more secure.
+Overall, Flipper Authenticator tries to stay as good and safe as it is possible, however as any other application it should also be used while keeping its limitations in mind.
+
+If you have an ideas of how we can make Flipper Authenticator even more secure, please let me know.
