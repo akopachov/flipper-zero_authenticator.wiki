@@ -1,5 +1,6 @@
 * [[Home]]
 * [[FAQ]]
+  * [[How does it work?]]
   * [[Is it secure?]]
   * [[How to get it?]]
   * [[How to build it?]]
