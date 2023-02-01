@@ -1,5 +1,5 @@
 Flipper Authenticator application DOES NOT require any connection to your phone, computer, bluetooth, wi-fi and etc. It works completely offline.
 
-When you set up two-factor authentication on an account you want to protect, the Flipper Authenticator generates a `N`-digit code that you need to enter to log in. For security reasons, the code changes every `M` seconds, so you don’t have a lot of time to enter it. Where `N` and `M` are configurable depends on service provider requirements.
+When you set up two-factor authentication on an account you want to protect, the Flipper Authenticator generates a `N`-digit code that you need to enter to log in. For security reasons, the code changes every `M` seconds, so you have limited time to enter it. Where `N` and `M` are configurable depends on service provider requirements.
 
 You can set up two-factor authentication with Flipper Authenticator on popular services like Gmail, Instagram, Facebook, Twitter, and LinkedIn. When you open the app, you can see all the services you setup or setup new if you would like.
