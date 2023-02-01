@@ -1,6 +1,6 @@
-### [[Is it secure?]]
-
 ### [[How does it work?]]
+
+### [[Is it secure?]]
 
 ### [[How to get it?]]
 
