@@ -2,3 +2,4 @@ When you set up two-factor authentication on an account you want to protect with
 
 You can set up two-factor authentication with Flipper Authenticator on popular services like Gmail, Instagram, Facebook, Twitter, and LinkedIn. When you open the app, you can see all the services you setup or setup new if you would like.
 
+Flipper Authenticator application DOES NOT require any connection to your phone, computer, bluetooth, wi-fi and etc. It works completely offline.
