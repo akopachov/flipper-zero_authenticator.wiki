@@ -8,4 +8,4 @@ If user provides plain token secret manually straight to a config file, once app
 
 Overall, Flipper Authenticator tries to stay as good and safe as it is possible, however as any other application it should also be used while keeping its limitations in mind.
 
-If you have an ideas of how we can make Flipper Authenticator even more secure, please let me know.
+If you have an ideas how we can make Flipper Authenticator even more secure, please let me know.
