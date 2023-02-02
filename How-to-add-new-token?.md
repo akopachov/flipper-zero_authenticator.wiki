@@ -19,6 +19,8 @@ These options are optional and need to be passed only in case if you are strongl
 
 It is possible to copy&paste plain token secret straight into config file. To do that, take a look at [config file format description](https://github.com/akopachov/flipper-zero_authenticator/blob/master/docs/conf-file_description.md) and use it as a reference to add new token straight in config file. Then use plain token secret for `TokenSecret` section. Finally, run Flipper Authenticator app to make sure your newly added token is added and to let application encrypt it.
 
+Some providers (ex. Amazon) shows token secrets as a grouped string (ex. `XXXX ZZZZ YYYY NNNN MMMM`), it is fine to use such a string if you are entering token secret manually or using CLI, however it is not allowed to use such a string to copy&paste it straight to a config file. In such a scenario you need to drop all the whitespaces from your token secret before putting it into config file.
+
 ## Using built-in GUI
 
 This option is not that convenient, but still could be used.
