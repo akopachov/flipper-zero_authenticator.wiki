@@ -4,4 +4,4 @@ When setting up 2FA almost all service providers as one of the steps shows QR co
 
 Details may vary depends on service provider, but in any case there will be an option to get plain token secret as [Base32](https://en.wikipedia.org/wiki/Base32)-encoded string. This string might be chunked into a group of short strings or be just a single long string, it could be upper-cased or lower-cased.
 
-Once you have this string you may use it to add new token into Flipper Authenticator application and then use generated code to finish up 2FA setup on service provider website.
+Once you have this string you may use it [[to add new token|How to add new token?]] into Flipper Authenticator application and then use generated code to finish up 2FA setup on service provider website.
