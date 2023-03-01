@@ -1,0 +1,12 @@
+### Common case
+
+It depends on whether another authenticator app allows you to get plain token secret somehow or not. If it allows then you may take that secret and just add it to Flipper Authenticator [as usual](https://github.com/akopachov/flipper-zero_authenticator/wiki/How-to-add-new-token%3F).
+If another app does not allow you to get plain token secret then unfortunately there is nothing what Flipper Authenticator can do on this. Details may depend on concrete app but in any case - plain token secret is a thing which you need to get somehow to be able to use Flipper Authenticator.
+
+### Google Authenticator
+
+You may use [this tool](https://github.com/krissrex/google-authenticator-exporter). **Please, keep in mind that I'm not an author or maintainer of this tool, I just heard from other people that it does work. So I do not accept any responsibility for that. In case of issue or questions please contact author\maintainer of this tool directly.**
+
+### Authy
+
+You may use [this](https://gist.github.com/mkyrychenko/6d3d2bcfdafeaeaae09ae81eb285af90) or [this](https://gist.github.com/gboudreau/94bb0c11a6209c82418d01a59d958c93) approach. **Please, keep in mind that I'm not an author or maintainer of these approaches, I just heard from other people that they do work. So I do not accept any responsibility for that. In case of issue or questions please contact author\maintainer of these approaches directly.**
