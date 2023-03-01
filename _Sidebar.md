@@ -13,3 +13,4 @@
   * [[How to backup?]]
   * [[How to reset application?]]
   * [[Flipper Authenticator generates invalid codes, why so?]]
+  * [[How to migrate from another authenticator app?]]
