@@ -16,4 +16,4 @@ Sometimes it is possible that you just made a mistake while typing or copying to
 
 ### Token hashing algorithm is not correct
 
-In majority of situations using default hashing algorithm `SHA1` should work just fine. But for some rare providers it might be necessary to use `SHA256` or `SHA512` as a hashinig alogorithm.
+In majority of situations using default hashing algorithm `SHA1` should work just fine. But for some rare providers it might be necessary to use `SHA256` or `SHA512` as a hashing alogorithm.
