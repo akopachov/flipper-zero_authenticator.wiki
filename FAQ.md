@@ -16,6 +16,8 @@
 
 ### [[How to add new token?]]
 
+### [[How to migrate from another authenticator app?]]
+
 ### [[How to change\recover PIN?]]
 
 ### [[How to backup?]]
