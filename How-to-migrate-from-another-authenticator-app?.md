@@ -13,4 +13,4 @@ You may use [this tool](https://github.com/krissrex/google-authenticator-exporte
 
 You may use [this](https://gist.github.com/mkyrychenko/6d3d2bcfdafeaeaae09ae81eb285af90) or [this](https://gist.github.com/gboudreau/94bb0c11a6209c82418d01a59d958c93) approach. 
 
-**Please, keep in mind that I'm not an author or maintainer of these approaches, I just heard from other people that they do work. So I do not accept any responsibility for that. In case of issue or questions please contact author\maintainer of these approaches directly.**
+**Please, keep in mind that I'm not an author or maintainer of these approaches, I just heard from other people that they do work. So I do not accept any responsibility for them. In case of issue or questions please contact author\maintainer of these approaches directly.**
