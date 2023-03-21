@@ -2,9 +2,13 @@ You may [[build|How to build it?]] it. Or if you don't want to build the app you
 
 To pick the right FAP file you would need to know what firmware your Flipper Zero device is running:
 
-| FAP file name | Base firmware | Compatibility |
-| ------------- | ------------- | ------------- |
-| `totp_official-stable_fw.fap` | Official Stable | Official Stable and any other firmware based on it |
-| `totp_official-dev_unleashed_fw.fap` | Official Dev | Official Dev and any other firmware based on it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware), [RogueMaster](https://github.com/RogueMaster/flipperzero-firmware-wPlugins), [Flipper-Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme), [Dexv](https://github.com/DXVVAY/Dexvmaster0) |
+| FAP file name | Base firmware | Features | Compatibility |
+| ------------- | ------------- | -------- | ------------- |
+| `totp_official-stable_fw.fap` | All | Official Stable | Official Stable and any other firmware based on it |
+| `totp_official-stable_fw_badbt-wo-icon.fap` | All except of "Bluetooth is advertising now" icon on the token screen | Official Stable | Official Stable and any other firmware based on it |
+| `totp_official-stable_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Official Stable | Official Stable and any other firmware based on it |
+| `totp_official-dev_unleashed_fw.fap` | All | Official Dev | Official Dev and any other firmware based on it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware), [RogueMaster](https://github.com/RogueMaster/flipperzero-firmware-wPlugins), [Flipper-Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme), [Dexv](https://github.com/DXVVAY/Dexvmaster0) |
+| `totp_official-dev_unleashed_fw_badbt-wo-icon.fap` | All except of "Bluetooth is advertising now" icon on the token screen | Official Dev | Official Dev and any other firmware based on it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware), [RogueMaster](https://github.com/RogueMaster/flipperzero-firmware-wPlugins), [Flipper-Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme), [Dexv](https://github.com/DXVVAY/Dexvmaster0) |
+| `totp_official-dev_unleashed_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Official Dev | Official Dev and any other firmware based on it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware), [RogueMaster](https://github.com/RogueMaster/flipperzero-firmware-wPlugins), [Flipper-Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme), [Dexv](https://github.com/DXVVAY/Dexvmaster0) |
 
 If you are not so sure which firmware your Flipper is running try `totp_official-stable_fw.fap` first and then if it will not work for your then try `totp_official-dev_unleashed_fw.fap`.
