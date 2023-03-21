@@ -7,7 +7,7 @@
   * [[Where is config file?]]
   * [[What is token secret and where to get it?]]
   * [[Is there a CLI?]]
-  * [[Manually typing codes is boring, is there a Bad USB mode?]]
+  * [[Is there a token input automation?]]
   * [[How to add new token?]]
   * [[How to change\recover PIN?]]
   * [[How to backup?]]
