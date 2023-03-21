@@ -2,8 +2,8 @@ You may [[build|How to build it?]] it. Or if you don't want to build the app you
 
 To pick the right FAP file you would need to know what firmware your Flipper Zero device is running:
 
-| FAP file name | Base firmware | Features | Compatibility |
-| ------------- | ------------- | -------- | ------------- |
+| FAP file name | Features | Base firmware | Compatibility |
+| ------------- | -------- | ------------- | ------------- |
 | `totp_official-stable_fw.fap` | All | Official Stable | Official Stable and any other firmware compatible with it |
 | `totp_official-stable_fw_badbt-wo-icon.fap` | All except of "Bluetooth is advertising now" icon on the token screen | Official Stable | Official Stable and any other firmware compatible with it |
 | `totp_official-stable_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Official Stable | Official Stable and any other firmware compatible with it |
