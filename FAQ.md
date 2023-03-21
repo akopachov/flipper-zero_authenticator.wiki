@@ -12,7 +12,7 @@
 
 ### [[Is there a CLI?]]
 
-### [[Manually typing codes is boring, is there a Bad USB mode?]]
+### [[Is there a token input automation?]]
 
 ### [[How to add new token?]]
 
