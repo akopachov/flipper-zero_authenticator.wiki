@@ -14,4 +14,4 @@ This option is enabled by default. You can always enable or disable it via setti
 
 To do that you need to pair Flipper Zero device to the device where you want your code to be entered while running Flipper Authenticator application. And then hold <span title="Arrow Up">▲</span> button for 1-2sec.
 
-This option is **disabled** by default. You can always enable or disable it via settings menu of the app or via [[CLI|Is there a CLI?]]. Also this option might be physically disabled by using [[appropriate edition of Flipper Authenticator FAP file|How to get it?]]
+This option is **disabled** by default. You can always enable or disable it via settings menu of the app or via [[CLI|Is there a CLI?]]. Also this option could be physically disabled by using [[appropriate edition of Flipper Authenticator FAP file|How to get it?]]
