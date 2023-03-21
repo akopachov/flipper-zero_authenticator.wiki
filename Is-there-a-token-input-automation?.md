@@ -2,7 +2,7 @@
 
 Manual typing codes is boring. So Flipper Authenticator supports token input automation 😀
 
-First of all you need to pick the code which you would like to automatically type. Then you have two possible options:
+First of all you need to pick the code which you would like to be automatically typed. Then you have two possible options:
 
 ### Automate via USB (BadUSB)
 
