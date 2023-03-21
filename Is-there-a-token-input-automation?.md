@@ -1,4 +1,4 @@
-**YES!**
+### YES!
 
 Manual typing codes is boring. So Flipper Authenticator supports token input automation 😀
 
