@@ -40,6 +40,6 @@ Here is the list of available commands, their arguments, options and usage:
 | `-d <digits>` | Number of digits to generate, one of: `6`, `8` [default: `6`] |
 | `-l <duration>` | Token lifetime duration in seconds, between: `15` and `255` [default: `30`] |
 | `-u` | Show console user input as-is without masking |
-| `-b <feature>` | Token automation features to be enabled. Must be one of: `none`, `enter`, `tab` [default: `none`]<br />`none` - No features<br /> `enter` - Type <Enter> key at the end of token input automation<br />`tab` - Type <Tab> key at the end of token input automation<br />`slower` - Type slower |
+| `-b <feature>` | Token automation features to be enabled. Must be one of: `none`, `enter`, `tab` [default: `none`]<br /><br />`none` - No features<br /> `enter` - Type <Enter> key at the end of token input automation<br />`tab` - Type <Tab> key at the end of token input automation<br />`slower` - Type slower |
 | `-n <name>` | Token name |
 | `-f` | Force command to do not ask user for interactive confirmation |
