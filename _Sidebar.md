@@ -15,3 +15,4 @@
   * [[Flipper Authenticator generates invalid codes, why so?]]
   * [[How to migrate from another authenticator app?]]
   * [[TOTP codes became invalid after daylight saving time switch, why?]]
+  * [[Is it possible to connect "Flipper Authenticator" and "Bluetooth Remote" apps to the same device via Bluetooth?]]
