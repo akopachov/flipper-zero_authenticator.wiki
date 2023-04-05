@@ -36,8 +36,8 @@ Here is the list of available commands, their arguments, options and usage:
 
 | Option | Description |
 | ------ | ----------- |
-| `-a <algo>` | Token hashing algorithm. Must be one of: `sha1`, `sha256`, `sha512` [default: `sha1`] |
-| `-d <digits>` | Number of digits to generate, one of: `6`, `8` [default: `6`] |
+| `-a <algo>` | Token hashing algorithm. Must be one of: `sha1`, `sha256`, `sha512`, `steam` [default: `sha1`] |
+| `-d <digits>` | Number of digits to generate, one of: `5`, `6`, `8` [default: `6`] |
 | `-e <encoding>` | Token secret encoding, one of `base32`, `base64` [default: `base32`] |
 | `-l <duration>` | Token lifetime duration in seconds, between: `15` and `255` [default: `30`] |
 | `-u` | Show console user input as-is without masking |
