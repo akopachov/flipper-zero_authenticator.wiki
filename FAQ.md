@@ -16,6 +16,8 @@
 
 ### [[How to add new token?]]
 
+### [[Does it support Steam-style tokens?]]
+
 ### [[How to change\recover PIN?]]
 
 ### [[How to backup?]]
