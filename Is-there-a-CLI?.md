@@ -12,7 +12,7 @@ Here is the list of available commands, their arguments, options and usage:
 | `totp (list \| ls)` | List all available tokens |
 | `totp (lsattr \| cat) <index>` | Displays token details |
 | `totp (add \| mk \| new) <name> [-a <algo>] [-d <digits>] [-l <duration>] [-u] [-b <feature>]...` | Add new token |
-| `totp (update) <index> [-a <algo>] [-n <name>] [-d <digits>] [-l <duration>] [-u] [-b <feature>]...` | Update existing token |
+| `totp (update) <index> [-a <algo>] [-n <name>] [-d <digits>] [-l <duration>] [-u] [-s] [-b <feature>]...` | Update existing token |
 | `totp (delete \| rm) <index> [-f]` | Delete existing token |
 | `totp (timezone \| tz) [<timezone>]` | Get or set current timezone |
 | `totp (move \| mv) <index> <new_index>` | Move token |
@@ -42,4 +42,5 @@ Here is the list of available commands, their arguments, options and usage:
 | `-u` | Show console user input as-is without masking |
 | `-b <feature>` | Token automation features to be enabled. Must be one of: `none`, `enter`, `tab` [default: `none`]<br /><br />`none` - No features<br /> `enter` - Type <Enter> key at the end of token input automation<br />`tab` - Type <Tab> key at the end of token input automation<br />`slower` - Type slower |
 | `-n <name>` | Token name |
+| `-s` | Update token secret |
 | `-f` | Force command to do not ask user for interactive confirmation |
