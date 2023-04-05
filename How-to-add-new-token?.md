@@ -10,7 +10,7 @@ This option is the most user-friendly and convenient way to add new token.
 Optionally `totp add` command may accept following options
 
 * `-a <algo>`, where `<algo>` is token hashing algorithm (could be `sha1`, `sha256` or `sha512`, `steam`)
-* `-d <digits>`, where `<digits>` is number of digits to generate (could be `6` or `8`)
+* `-d <digits>`, where `<digits>` is number of digits to generate (could be `5`, `6` or `8`)
 * `-l <duration>`, where `<duration>` is token lifetime duration in seconds (must be between `15` and `255`)
 
 These options are optional and need to be passed only in case if you are strongly sure that default values are not acceptable for your case.
