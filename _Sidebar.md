@@ -9,6 +9,7 @@
   * [[Is there a CLI?]]
   * [[Is there a token input automation?]]
   * [[How to add new token?]]
+  * [[Does it support Steam-style tokens?]]
   * [[How to change\recover PIN?]]
   * [[How to backup?]]
   * [[How to reset application?]]
