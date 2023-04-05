@@ -11,8 +11,8 @@ Here is the list of available commands, their arguments, options and usage:
 | `totp (help \| h \| ?)` | Show command usage help |
 | `totp (list \| ls)` | List all available tokens |
 | `totp (lsattr \| cat) <index>` | Displays token details |
-| `totp (add \| mk \| new) <name> [-a <algo>] [-d <digits>] [-l <duration>] [-u] [-b <feature>]...` | Add new token |
-| `totp (update) <index> [-a <algo>] [-n <name>] [-d <digits>] [-l <duration>] [-u] [-s] [-b <feature>]...` | Update existing token |
+| `totp (add \| mk \| new) <name> [-a <algo>] [-e <encoding>] [-d <digits>] [-l <duration>] [-u] [-b <feature>]...` | Add new token |
+| `totp (update) <index> [-a <algo>] [-e <encoding>] [-n <name>] [-d <digits>] [-l <duration>] [-u] [-s] [-b <feature>]...` | Update existing token |
 | `totp (delete \| rm) <index> [-f]` | Delete existing token |
 | `totp (timezone \| tz) [<timezone>]` | Get or set current timezone |
 | `totp (move \| mv) <index> <new_index>` | Move token |
@@ -38,6 +38,7 @@ Here is the list of available commands, their arguments, options and usage:
 | ------ | ----------- |
 | `-a <algo>` | Token hashing algorithm. Must be one of: `sha1`, `sha256`, `sha512` [default: `sha1`] |
 | `-d <digits>` | Number of digits to generate, one of: `6`, `8` [default: `6`] |
+| `-e <encoding>` | Token secret encoding, one of `base32`, `base64` [default: `base32`] |
 | `-l <duration>` | Token lifetime duration in seconds, between: `15` and `255` [default: `30`] |
 | `-u` | Show console user input as-is without masking |
 | `-b <feature>` | Token automation features to be enabled. Must be one of: `none`, `enter`, `tab` [default: `none`]<br /><br />`none` - No features<br /> `enter` - Type <Enter> key at the end of token input automation<br />`tab` - Type <Tab> key at the end of token input automation<br />`slower` - Type slower |
