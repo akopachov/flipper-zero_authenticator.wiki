@@ -5,13 +5,13 @@ To pick the right FAP file you would need to know what firmware your Flipper Zer
 | FAP file name | Features | Base firmware | Compatibility |
 | ------------- | -------- | ------------- | ------------- |
 | `totp_official-stable_fw.fap` | All | Official Stable | Official Stable and any other firmware compatible with it |
-| `totp_official-stable_fw_badbt-wo-icon.fap` | All except of "Bluetooth is advertising now" icon on the token screen | Official Stable | Official Stable and any other firmware compatible with it |
+| `totp_official-stable_fw_badbt-wo-icon.fap` | All except of "Automation methods" icon on the token screen | Official Stable | Official Stable and any other firmware compatible with it |
 | `totp_official-stable_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Official Stable | Official Stable and any other firmware compatible with it |
 | `totp_official-dev_unleashed_fw.fap` | All | Official Dev | Official Dev and any other firmware compatible with it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware) for example |
-| `totp_official-dev_unleashed_fw_badbt-wo-icon.fap` | All except of "Bluetooth is advertising now" icon on the token screen | Official Dev | Official Dev and any other firmware compatible with it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware) for example |
+| `totp_official-dev_unleashed_fw_badbt-wo-icon.fap` | All except of "Automation methods" icon on the token screen | Official Dev | Official Dev and any other firmware compatible with it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware) for example |
 | `totp_official-dev_unleashed_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Official Dev | Official Dev and any other firmware compatible with it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware) for example |
 | `totp_xtreme_fw.fap` | All | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it |
-| `totp_xtreme_fw_badbt-wo-icon.fap` | All except of "Bluetooth is advertising now" icon on the token screen | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it |
+| `totp_xtreme_fw_badbt-wo-icon.fap` | All except of "Automation methods" icon on the token screen | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it |
 | `totp_xtreme_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it |
 
 If you are not so sure which firmware your Flipper is running try `totp_official-stable_fw.fap` first and then if it doesn't work for your then try `totp_official-dev_unleashed_fw.fap`.
