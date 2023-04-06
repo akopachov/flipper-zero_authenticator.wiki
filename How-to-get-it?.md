@@ -10,7 +10,6 @@ To pick the right FAP file you would need to know what firmware your Flipper Zer
 | `totp_official-dev_unleashed_fw.fap` | All | Official Dev | Official Dev and any other firmware compatible with it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware) for example |
 | `totp_official-dev_unleashed_fw_badbt-wo-icon.fap` | All except of "Bluetooth is advertising now" icon on the token screen | Official Dev | Official Dev and any other firmware compatible with it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware) for example |
 | `totp_official-dev_unleashed_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Official Dev | Official Dev and any other firmware compatible with it, such as [Unleashed](https://github.com/DarkFlippers/unleashed-firmware) for example |
-
 | `totp_xtreme_fw.fap` | All | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it |
 | `totp_xtreme_fw_badbt-wo-icon.fap` | All except of "Bluetooth is advertising now" icon on the token screen | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it |
 | `totp_xtreme_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it |
