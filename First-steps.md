@@ -1,6 +1,6 @@
 Assuming that you successfully [[got Flipper Authenticator application|How to get it?]] on your Flipper Zero device, what to do next?
 
-First of all, connect your Flipper Zero device to [qFlipper](https://docs.flipperzero.one/qflipper) application to sync Flipper Zero clock and make sure they are precise. Remember, you have to do it from time to time, because Flipper Zero device has known clock-drifting problem.
+First of all, connect your Flipper Zero device to [qFlipper](https://docs.flipperzero.one/qflipper) application to sync Flipper Zero clock and make sure it is precise. Remember, you have to do it from time to time, because Flipper Zero device has known clock-drifting problem.
 
 Then, well, it may sound obvious, but START the APP! 😄 
 
