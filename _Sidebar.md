@@ -1,4 +1,5 @@
 * [[Home]]
+* [[First steps]]
 * [[FAQ]]
   * [[How does it work?]]
   * [[Is it secure?]]
