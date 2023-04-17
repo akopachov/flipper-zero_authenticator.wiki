@@ -6,7 +6,7 @@ Flipper Zero clock has known clock drift problem. So there is a chance that cloc
 
 ### Timezone is not correct
 
-Because of Flipper Zero API doesn't provide an access to timezone offset it is necessary to set it manually for correct TOTP tokens generation. You may find you timezone offset (or another name is "UTC offset") [here](https://www.timeanddate.com/time/map/), [here](https://www.utctime.net/time-zone-abbreviations), [here](https://time.is/) or on any other website found in [google](https://letmegooglethat.com/?q=What+is+my+timezone+offset). Then set it in setting menu of Flipper Authenticator or using CLI command `totp tz` or put straight into [conf file](https://github.com/akopachov/flipper-zero_authenticator/blob/master/docs/conf-file_description.md). 
+Because of Flipper Zero API doesn't provide an access to timezone offset it is necessary to set it manually for correct TOTP tokens generation. You may find your timezone offset (or another name is "UTC offset") [here](https://www.timeanddate.com/time/map/), [here](https://www.utctime.net/time-zone-abbreviations), [here](https://time.is/) or on any other website found in [google](https://letmegooglethat.com/?q=What+is+my+timezone+offset). Then set it in setting menu of Flipper Authenticator or using CLI command `totp tz` or put straight into [conf file](https://github.com/akopachov/flipper-zero_authenticator/blob/master/docs/conf-file_description.md). 
 
 Remember that if you are setting timezone via CLI or manually in conf file timezone must be provided <u>in hours</u>. Example: if your timezone is `UTC+5:30` means `5` hours and `30` minutes you should provide it as `5.50` (`5 hours + 0.5 hour (30 minutes)`) and not `5.30` or so.
 
