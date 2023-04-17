@@ -22,7 +22,7 @@ Regardless of whether you setup PIN or not, but finally you will be brought to "
 
 Initially this list is empty. But before we add first token, let's setup correct timezone offset. 
 
-Because of Flipper Zero API doesn't provide an access to timezone offset it is necessary to set it manually for correct TOTP codes generation. You may find you timezone offset (or another name is "UTC offset") [here](https://www.timeanddate.com/time/map/), [here](https://www.utctime.net/time-zone-abbreviations), [here](https://time.is/) or on any other website found in [google](https://letmegooglethat.com/?q=What+is+my+timezone+offset).
+Because of Flipper Zero API doesn't provide an access to timezone offset it is necessary to set it manually for correct TOTP codes generation. You may find your timezone offset (or another name is "UTC offset") [here](https://www.timeanddate.com/time/map/), [here](https://www.utctime.net/time-zone-abbreviations), [here](https://time.is/) or on any other website found in [google](https://letmegooglethat.com/?q=What+is+my+timezone+offset).
 
 Once you found your timezone offset, press "OK" (central) button on directional pad of your Flipper Zero device to get to Flipper Authenticator menu:
 
