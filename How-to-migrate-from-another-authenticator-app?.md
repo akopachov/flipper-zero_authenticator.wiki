@@ -5,7 +5,8 @@ If another app does not allow you to get plain token secret then unfortunately t
 
 ### Google Authenticator
 
-You may use [this tool](https://github.com/krissrex/google-authenticator-exporter). 
+You may use [this tool](https://github.com/krissrex/google-authenticator-exporter).
+If you want things fast & easy you can follow the steps of this [repository](https://github.com/IadRabbit/FlipperZero_Authenticator_Import).
 
 **Please, keep in mind that I'm not an author or maintainer of this tool, I just heard from other people that it does work. So I do not accept any responsibility for that. In case of issues, questions or concerns please contact author\maintainer of this tool directly.**
 
