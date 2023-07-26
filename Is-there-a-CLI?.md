@@ -16,7 +16,7 @@ Here is the list of available commands, their arguments, options and usage:
 | `totp (delete \| rm) <index> [-f]` | Delete existing token |
 | `totp (timezone \| tz) [<timezone>]` | Get or set current timezone |
 | `totp (move \| mv) <index> <new_index>` | Move token |
-| `totp pin (set \| remove)` | Set\change\remove PIN |
+| `totp pin (set \| remove) [-c <slot>]` | Set\change\remove PIN |
 | `totp notify [<notification>...]` | Get or set notification method |
 | `totp reset` | Reset application to default settings |
 | `totp automation [<automation>...]` | Get or set automation method |
@@ -45,3 +45,4 @@ Here is the list of available commands, their arguments, options and usage:
 | `-n <name>` | Token name |
 | `-s` | Update token secret |
 | `-f` | Force command to do not ask user for interactive confirmation |
+| `-c <slot>` | New crypto key slot. Must be between `6` and `100` |
