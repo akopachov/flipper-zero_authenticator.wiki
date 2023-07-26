@@ -45,4 +45,4 @@ Here is the list of available commands, their arguments, options and usage:
 | `-n <name>` | Token name |
 | `-s` | Update token secret |
 | `-f` | Force command to do not ask user for interactive confirmation |
-| `-c <slot>` | New crypto key slot. Must be between `6` and `100` |
+| `-c <slot>` | New crypto key slot. Must be between `12` and `100` |
