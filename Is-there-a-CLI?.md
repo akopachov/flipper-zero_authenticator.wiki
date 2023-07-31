@@ -19,7 +19,7 @@ Here is the list of available commands, their arguments, options and usage:
 | `totp pin (set \| remove) [-c <slot>]` | Set\change\remove PIN |
 | `totp notify [<notification>...]` | Get or set notification method |
 | `totp reset` | Reset application to default settings |
-| `totp automation [<automation>...]` | Get or set automation method |
+| `totp automation [-k <layout>] [<automation>...]` | Get or set automation settings |
 
 ## Arguments
 
@@ -46,3 +46,4 @@ Here is the list of available commands, their arguments, options and usage:
 | `-s` | Update token secret |
 | `-f` | Force command to do not ask user for interactive confirmation |
 | `-c <slot>` | New crypto key slot. Must be between `12` and `100` |
+| `-k <layout>` | Automation keyboard layout. Must be one of: `QWERTY`, `AZERTY` |
