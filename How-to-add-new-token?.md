@@ -1,6 +1,11 @@
+## Using Flipper Authenticator Companion (FAC) app
+
+This option is the most user-friendly and convenient way to add new token. 
+
+Checkout [official repo](https://github.com/akopachov/flipper-zero_authenticator-companion) to get this app running on your machine.
+
 ## Using CLI
 
-This option is the most user-friendly and convenient way to add new token.
 1. Launch Flipper Authenticator application
 2. Provide PIN if you setup it
 3. Connect to your Flipper using some telnet agent or just use [web-based](https://lab.flipper.net/cli) agent.
