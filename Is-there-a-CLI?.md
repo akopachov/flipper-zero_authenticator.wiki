@@ -9,6 +9,7 @@ Here is the list of available commands, their arguments, options and usage:
 | Command usage | Description |
 | ------------- | ----------- |
 | `totp (help \| h \| ?)` | Show command usage help |
+| `totp version` | Get application version |
 | `totp (list \| ls)` | List all available tokens |
 | `totp (lsattr \| cat) <index>` | Displays token details |
 | `totp (add \| mk \| new) <name> [-a <algo>] [-e <encoding>] [-d <digits>] [-l <duration>] [-u] [-b <feature>]...` | Add new token |
