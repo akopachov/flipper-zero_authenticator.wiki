@@ -47,4 +47,4 @@ Here is the list of available commands, their arguments, options and usage:
 | `-s` | Update token secret |
 | `-f` | Force command to do not ask user for interactive confirmation |
 | `-c <slot>` | New crypto key slot. Must be between `12` and `100` |
-| `-k <layout>` | Automation keyboard layout. Must be one of: `QWERTY`, `AZERTY` |
+| `-k <layout>` | Automation keyboard layout. Must be one of: `QWERTY`, `AZERTY`, `QWERTZ` |
