@@ -20,3 +20,4 @@
   * [[Is it possible to connect "Flipper Authenticator" and "Bluetooth Remote" apps to the same device via Bluetooth?]]
   * [[What does "API version mismatch" error mean?]]
   * [[Does it support AZERTY\QWERTZ keyboard layout?]]
+  * [[Is there a companion app for desktop?]]
