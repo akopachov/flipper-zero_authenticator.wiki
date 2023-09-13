@@ -1,16 +1,16 @@
-You may [[build|How to build it?]] it. Or if you don't want to build the app yourself then just pull the right FAP file from [latest release](https://github.com/akopachov/flipper-zero_authenticator/releases) and put it to your Flipper Zero device by copying it to `/ext/apps/Tools`. After that you should be able to run it on your Flipper. Also you may use [FlipC.org](https://flipc.org/akopachov/flipper-zero_authenticator?branch=master&root=totp) to get app to your flipper. Just in case if you would like to get app with custom font - consider supporting author [here](https://ko-fi.com/akopachov), [here](https://www.patreon.com/akopachov), [here](https://www.buymeacoffee.com/mijumoho) or in any other way.
+You may [[build|How to build it?]] it. Or if you don't want to build the app yourself then just pull the right artifact from [latest release](https://github.com/akopachov/flipper-zero_authenticator/releases) and extract it to the root of SD-card on your Flipper Zero. After that you should be able to run it on your Flipper. Also you may use [FlipC.org](https://flipc.org/akopachov/flipper-zero_authenticator?branch=master&root=totp) to get app to your flipper. Just in case if you would like to get app with custom font - consider supporting author [here](https://ko-fi.com/akopachov), [here](https://www.patreon.com/akopachov), [here](https://www.buymeacoffee.com/mijumoho) or in any other way.
 
 To pick the right FAP file you would need to know what firmware your Flipper Zero device is running:
 
 | FAP file name | Features | Base firmware | Compatibility |
 | ------------- | -------- | ------------- | ------------- |
-| `totp_official-stable_fw.fap` | All | Official Stable | Official Stable and any other firmware compatible with it |
-| `totp_official-stable_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Official Stable | Official Stable and any other firmware compatible with it |
-| `totp_official-dev_fw.fap` | All | Official Dev | Official Dev and any other firmware compatible with it |
-| `totp_official-dev_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Official Dev | Official Dev and any other firmware compatible with it |
-| `totp_xtreme_unleashed_fw.fap` | All | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it (example: [Unleashed](https://github.com/DarkFlippers/unleashed-firmware)) |
-| `totp_xtreme_unleashed_fw_no-badbt.fap` | All except of Bluetooth token input automation (BadBT) | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it (example: [Unleashed](https://github.com/DarkFlippers/unleashed-firmware)) |
+| `totp_official-stable_fw.zip` | All | Official Stable | Official Stable and any other firmware compatible with it |
+| `totp_official-stable_fw_no-badbt.zip` | All except of Bluetooth token input automation (BadBT) | Official Stable | Official Stable and any other firmware compatible with it |
+| `totp_official-dev_fw.zip` | All | Official Dev | Official Dev and any other firmware compatible with it |
+| `totp_official-dev_fw_no-badbt.zip` | All except of Bluetooth token input automation (BadBT) | Official Dev | Official Dev and any other firmware compatible with it |
+| `totp_xtreme_unleashed_fw.zip` | All | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it (example: [Unleashed](https://github.com/DarkFlippers/unleashed-firmware)) |
+| `totp_xtreme_unleashed_fw_no-badbt.zip` | All except of Bluetooth token input automation (BadBT) | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it (example: [Unleashed](https://github.com/DarkFlippers/unleashed-firmware)) |
 
-If you are not so sure which firmware your Flipper is running try `totp_official-stable_fw.fap` first and then if it doesn't work for your then try `totp_official-dev_fw.fap`.
+If you are not so sure which firmware your Flipper is running try `totp_official-stable_fw.zip` first and then if it doesn't work for your then try `totp_official-dev_fw.zip`.
 
 If you would like to make sure that Flipper Authenticator is completely unable to type code via Bluetooth (BadBT) use the FAP file suffixed with `no-badbt`. These FAP files are build by completely disabling all the code which deals with Bluetooth, so that you can be sure that Flipper Authenticator is physically can not send anything anywhere via Bluetooth.
