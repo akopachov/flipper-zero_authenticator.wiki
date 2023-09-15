@@ -5,6 +5,8 @@ It is suggested to use [Flipper Authenticator Companion](https://github.com/akop
 If [Flipper Authenticator Companion](https://github.com/akopachov/flipper-zero_authenticator-companion) app doesn't support your authenticator, then it depends on whether another authenticator app allows you to get plain token secret somehow or not. If it allows then you may take that secret and just add it to Flipper Authenticator [as usual](https://github.com/akopachov/flipper-zero_authenticator/wiki/How-to-add-new-token%3F).
 If another app does not allow you to get plain token secret then unfortunately there is nothing what Flipper Authenticator can do on this. Details may depend on concrete app but in any case - plain token secret is a thing which you need to get somehow to be able to use Flipper Authenticator.
 
+## Manual 3-rd party approaches
+
 ### Google Authenticator
 
 You may use [this tool](https://github.com/krissrex/google-authenticator-exporter).
