@@ -16,6 +16,8 @@
 
 ### [[How to add new token?]]
 
+### **[[Why it is not listed in official Flipper Application Catalog?]]**
+
 ### [[Does it support Steam-style tokens?]]
 
 ### [[How to change\recover PIN?]]
