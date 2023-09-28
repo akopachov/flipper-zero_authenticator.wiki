@@ -16,8 +16,6 @@
 
 ### [[How to add new token?]]
 
-### **[[Why it is not listed in official Flipper Application Catalog?]]**
-
 ### [[Does it support Steam-style tokens?]]
 
 ### [[How to change\recover PIN?]]
@@ -39,3 +37,5 @@
 ### [[Does it support AZERTY\QWERTZ keyboard layout?]]
 
 ### [[Is there a companion app for desktop?]]
+
+### **[[Why it is not listed in official Flipper Application Catalog?]]**
