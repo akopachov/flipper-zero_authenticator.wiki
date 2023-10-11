@@ -8,10 +8,10 @@ It appeared that maintainers of Flipper Application Catalog do not like this [di
 
 As an original author of Flipper Authenticator application I decided to do not obey and to do not delete a link to the [discord server](https://discord.gg/flipper-xtreme) from app description because of the following reasons:
 
-1. I strongly believe in freedom and human rights to choose what to use\read\watch and etc.
+1. I strongly believe in a freedom and human rights to choose what to use\read\watch and etc.
 1. I strongly believe that nobody should follow the lead of censorship and dictatorship.
 1. I strongly believe that it is necessary to be able to accept criticism and disagreement with your own opinion instead of trying to censor somebody or shut somebody's mouth
 
 **Overall, I'm not going to obey any sort of censorship on my own app, given that I did not violate any legal rules or laws.**
 
-If one day Flipper Application Catalog maintainers change their mind, stop censorship and stop dictating authors how their apps should be described, formatted, and structured then I'll definitely return it back to the Flipper Application Catalog and will be maintaining it there. Up until than I'll still continue maintaining Flipper Authenticator app and everybody will be able to get latest and greatest version from its [official github repo](https://github.com/akopachov/flipper-zero_authenticator/releases).
+If one day Flipper Application Catalog maintainers change their mind, stop censorship and stop dictating authors how their apps should be described, formatted, and structured then I'll definitely return it back to the Flipper Application Catalog and will be maintaining it there. Up until then I'll still continue maintaining Flipper Authenticator app and everybody will be able to get latest and greatest version from its [official github repo](https://github.com/akopachov/flipper-zero_authenticator/releases).
