@@ -15,3 +15,13 @@ As an original author of Flipper Authenticator application I decided to do not o
 **Overall, I'm not going to obey any sort of censorship on my own app, given that I did not violate any legal rules or laws.**
 
 If one day Flipper Application Catalog maintainers change their mind, stop censorship and stop dictating authors how their apps should be described, formatted, and structured then I'll definitely return it back to the Flipper Application Catalog and will be maintaining it there. Up until then I'll still continue maintaining Flipper Authenticator app and everybody will be able to get latest and greatest version from its [official github repo](https://github.com/akopachov/flipper-zero_authenticator/releases).
+
+---
+
+#### Update 10/13/2023:
+
+Flipper Devices restricted discussion on the [pull request](https://github.com/flipperdevices/flipper-application-catalog/pull/156) where they delisted Flipper Authenticator from catalog with pretty nice explanation:
+
+![image](https://github.com/akopachov/flipper-zero_authenticator/assets/1217426/3fe6e3c5-13b9-42a6-b757-4433c4773839)
+
+That's exactly what you all should know about Flipper Devices censorship practices.
