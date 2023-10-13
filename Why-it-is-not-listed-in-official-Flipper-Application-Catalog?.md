@@ -18,7 +18,7 @@ If one day Flipper Application Catalog maintainers change their mind, stop censo
 
 ---
 
-### Update 10/13/2023:
+#### Update 10/13/2023
 
 Flipper Devices restricted discussion on the [pull request](https://github.com/flipperdevices/flipper-application-catalog/pull/156) where they delisted Flipper Authenticator from catalog with pretty nice explanation:
 
