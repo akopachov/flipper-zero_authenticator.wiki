@@ -21,6 +21,7 @@ Here is the list of available commands, their arguments, options and usage:
 | `totp notify [<notification>...]` | Get or set notification method |
 | `totp reset` | Reset application to default settings |
 | `totp automation [-k <layout>] [<automation>...]` | Get or set automation settings |
+| `totp export` | Exports and prints all the tokens into URI-list format |
 
 ## Arguments
 
