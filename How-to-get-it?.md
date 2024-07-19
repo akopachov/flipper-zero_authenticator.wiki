@@ -1,16 +1,12 @@
-You may [[build|How to build it?]] it. Or if you don't want to build the app yourself then just pull the right artifact from [latest release](https://github.com/akopachov/flipper-zero_authenticator/releases) and extract it to the root of SD-card on your Flipper Zero. [Nightly builds](https://github.com/akopachov/flipper-zero_authenticator/actions/workflows/nightly-build.yml) are also available and getting build every day based of latest firmwares version. After that you should be able to run it on your Flipper. Also you may use [FlipC.org](https://flipc.org/akopachov/flipper-zero_authenticator?branch=master&root=totp) to get app to your flipper.
+You may [[build|How to build it?]] it. Or if you don't want to build the app yourself then just pull the right artifact from [latest release](https://github.com/akopachov/flipper-zero_authenticator/releases) and extract it to the root of SD-card on your Flipper Zero. [Nightly builds](https://github.com/akopachov/flipper-zero_authenticator/actions/workflows/nightly-build.yml) are also available and getting build every day based of latest firmwares version. After that, you should be able to run it on your Flipper.
 
-To pick the right artifact you would need to know what firmware your Flipper Zero device is running:
+To pick the right artifact you would need to know what firmware your Flipper Zero device is running. All the artifacts are named using the same pattern - `totp_{firmware}_{channel}_fw_{modifications}.zip`, where 
 
-| FAP file name | Features | Base firmware | Compatibility |
-| ------------- | -------- | ------------- | ------------- |
-| `totp_official-stable_fw.zip` | All | Official Stable | Official Stable and any other firmware compatible with it |
-| `totp_official-stable_fw_no-badbt.zip` | All except of Bluetooth token input automation (BadBT) | Official Stable | Official Stable and any other firmware compatible with it |
-| `totp_official-dev_fw.zip` | All | Official Dev | Official Dev and any other firmware compatible with it |
-| `totp_official-dev_fw_no-badbt.zip` | All except of Bluetooth token input automation (BadBT) | Official Dev | Official Dev and any other firmware compatible with it |
-| `totp_xtreme_unleashed_fw.zip` | All | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it (example: [Unleashed](https://github.com/DarkFlippers/unleashed-firmware)) |
-| `totp_xtreme_unleashed_fw_no-badbt.zip` | All except of Bluetooth token input automation (BadBT) | Xtreme | [Xtreme](https://github.com/ClaraCrazy/Flipper-Xtreme) and any other firmware compatible with it (example: [Unleashed](https://github.com/DarkFlippers/unleashed-firmware)) |
+| Placeholder | Description | Possible values |
+| ----------- | ----------- | --------------- |
+| `{firmware}` | Firmware name | [`momentum`](https://momentum-fw.dev/), [`xtreme`](https://flipper-xtre.me/), [`unleashed`](https://flipperunleashed.com/), [`official`](https://flipperzero.one/) |
+| `{channel}` | Firmware update channel | `dev`, `stable` |
+| `{modifications}` | Modifications of the base application | <ul><li>`(empty)` - base application without modifications</li><li>`no-badbt` - base application without BadBT automation, all the Bluetooth-related code is excluded</li><li>`old-crypto-support` - base application with old encryption-algorithms support enabled (useful if you have old config file that you would like to migrate)</li></ul> |
 
-If you are not so sure which firmware your Flipper is running try `totp_official-stable_fw.zip` first and then if it doesn't work for your then try `totp_official-dev_fw.zip`.
-
-If you would like to make sure that Flipper Authenticator is completely unable to type code via Bluetooth (BadBT) use the FAP file suffixed with `no-badbt`. These FAP files are build by completely disabling all the code which deals with Bluetooth, so that you can be sure that Flipper Authenticator is physically can not send anything anywhere via Bluetooth.
+> [!TIP]
+> If you are not so sure which firmware your Flipper is running try `totp_official-stable_fw.zip` first and then if it doesn't work for you then try `totp_official-dev_fw.zip`.
