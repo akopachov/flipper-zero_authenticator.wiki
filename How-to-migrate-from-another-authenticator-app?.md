@@ -12,10 +12,12 @@ If another app does not allow you to get plain token secret then unfortunately t
 You may use [this tool](https://github.com/krissrex/google-authenticator-exporter).
 If you want things fast & easy you can follow the steps of this [repository](https://github.com/IadRabbit/FlipperZero_Authenticator_Import).
 
-**Please, keep in mind that I'm not an author or maintainer of this tool, I just heard from other people that it does work. So I do not accept any responsibility for that. In case of issues, questions or concerns please contact author\maintainer of this tool directly.**
+> [!NOTE]
+> Please, keep in mind that I'm not an author or maintainer of this tool, I just heard from other people that it does work. So I do not accept any responsibility for that. In case of issues, questions or concerns please contact author\maintainer of this tool directly.
 
 ### Authy
 
 You may use [this](https://gist.github.com/mkyrychenko/6d3d2bcfdafeaeaae09ae81eb285af90), [this](https://gist.github.com/gboudreau/94bb0c11a6209c82418d01a59d958c93) or [this](https://github.com/alexzorin/authy/releases/latest) approach. 
 
-**Please, keep in mind that I'm not an author or maintainer of these approaches, I just heard from other people that they do work. So I do not accept any responsibility for them. In case of issues, questions or concerns please contact author\maintainer of these approaches directly.**
+> [!NOTE]
+> Please, keep in mind that I'm not an author or maintainer of these approaches, I just heard from other people that they do work. So I do not accept any responsibility for them. In case of issues, questions or concerns please contact author\maintainer of these approaches directly.
