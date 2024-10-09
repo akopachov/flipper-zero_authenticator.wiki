@@ -1,0 +1,1 @@
+If the user sets PIN it is not stored anywhere in any form. Instead, user will need to enter it each time he launches the application, and then it is used at runtime during the decryption process.
