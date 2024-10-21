@@ -23,4 +23,3 @@
   * [[Is there a companion app for desktop?]]
   * [[Is it possible to migrate to another authenticator app?]]
   * [[How PIN is stored?]]
-  * **[[Why it is not listed in official Flipper Application Catalog?]]**
