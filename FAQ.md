@@ -39,5 +39,3 @@
 ### [[Is there a companion app for desktop?]]
 
 ### [[Is it possible to migrate to another authenticator app?]]
-
-### **[[Why it is not listed in official Flipper Application Catalog?]]**
