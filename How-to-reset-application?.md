@@ -1,6 +1,6 @@
 There are two options to reset Flipper Authenticator to its default:
 
-1. Delete `/ext/authenticator/totp.conf` file
+1. Delete `/ext/apps_data/totp/totp.conf` file
 2. Use `totp reset` CLI command
 
 > [!WARNING]
